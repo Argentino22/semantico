@@ -1,0 +1,13 @@
+/* Esto es un comentario de CSS */
+
+/* Propiedad para colocar un color de fondo*/
+header {
+background-color:rgba(92, 43, 43, 0.664);
+color:rgb(12, 199, 12);
+}
+h2{
+    background-color: rgb(255, 0, 0);
+}
+section{
+    background-color: rgb(78, 27, 27);
+}
